@@ -1,0 +1,19 @@
+{
+  "source_record_id": "osm-node-990002",
+  "entity_type": "CO_SO",
+  "name_observed": "Nhà thuốc Minh Châu (Phường Thảo Điền (TP. Thủ Đức))",
+  "address_observed": "Đường Song Hành, Phường Thảo Điền (TP. Thủ Đức)",
+  "admin_unit_code": "79-760-02",
+  "latitude": 10.804499999999999,
+  "longitude": 106.736,
+  "geo_accuracy": 10,
+  "geocoding_source": "OpenStreetMap (ODbL 1.0)",
+  "geocoding_method": "OVERPASS_API",
+  "domain_code": "PUBLIC",
+  "industry_code": "Q86",
+  "channel_url": "https://www.openstreetmap.org/node/990002",
+  "platform_type": "ban_do",
+  "description_short": "pharmacy",
+  "locator_uri": "https://www.openstreetmap.org/node/990002",
+  "observed_at": "2026-12-25T02:40:39.540Z"
+}

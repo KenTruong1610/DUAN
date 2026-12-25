@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LADAVO Hub v0.1 — Nền tảng Dữ liệu & Bản đồ Kinh tế Địa phương</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-logo">LD</div>
+        <div>
+          <div class="brand-title">LADAVO Hub</div>
+          <div class="brand-sub">UEH Data Hub × Local Node</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav"></nav>
+
+      <div class="sidebar-footer">
+        <div class="env-pill-row">
+          <span class="small"><span class="api-status-dot" id="api-dot"></span><span id="api-status-text">Chạy độc lập HTML</span></span>
+          <span class="badge badge-success">18 bảng SQL</span>
+        </div>
+        <div class="sidebar-meta">
+          Bản đồ: OpenStreetMap (Free)<br />
+          Quy tắc: <code>LADAVO-DG-001 v1.1</code>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="btn-icon mobile-only" id="btn-toggle-sidebar" title="Menu">☰</button>
+          <div>
+            <h1 class="page-title" id="page-title">Trung tâm Điều hành LADAVO</h1>
+            <div class="page-subtitle" id="page-subtitle">Quyền trước – chuẩn hóa sau – xác minh trước khi công bố – không ghi đè lịch sử</div>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="role-switcher">
+            <span>👤</span>
+            <select id="role-select">
+              <option value="ADMIN|admin|A">Quản trị hệ thống [Lớp A]</option>
+              <option value="UEH_APPROVER|ueh_approver|B">UEH Phê duyệt [Lớp B]</option>
+              <option value="OPERATOR|operator_01|A">Vận hành Connector [Lớp A]</option>
+              <option value="CNS_MEMBER|cns_anphu|A">Tổ CNS Cộng đồng [Tối thiểu]</option>
+              <option value="RESEARCHER|researcher_ueh|B">Nhóm Nghiên cứu UEH [Lớp B]</option>
+            </select>
+          </div>
+          <button class="btn btn-outline btn-sm" id="btn-export-sql" title="Tải toàn bộ dữ liệu hiện tại thành tệp .sql">⬇ Xuất .SQL</button>
+          <button class="btn btn-outline btn-sm" id="btn-reset-db" title="Khôi phục dữ liệu mẫu ban đầu">↺ Mẫu</button>
+          <button class="btn btn-outline btn-sm" id="btn-refresh">↻ Làm mới</button>
+        </div>
+      </header>
+
+      <main class="main-content" id="main-content"></main>
+    </div>
+  </div>
+
+  <div class="modal-backdrop hidden" id="modal-backdrop">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modal-title">Chi tiết</h3>
+        <button class="btn-icon" id="modal-close">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="js/local_api.js"></script>
+  <script src="js/app_v01.js"></script>
+</body>
+</html>

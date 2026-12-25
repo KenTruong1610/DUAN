@@ -1,0 +1,19 @@
+{
+  "source_record_id": "osm-node-990003",
+  "entity_type": "HO_KD",
+  "name_observed": "Cửa hàng Đặc sản Xanh (Phường Thảo Điền (TP. Thủ Đức))",
+  "address_observed": "Đường Nguyễn Duy Trinh, Phường Thảo Điền (TP. Thủ Đức)",
+  "admin_unit_code": "79-760-02",
+  "latitude": 10.8075,
+  "longitude": 106.73500000000001,
+  "geo_accuracy": 10,
+  "geocoding_source": "OpenStreetMap (ODbL 1.0)",
+  "geocoding_method": "OVERPASS_API",
+  "domain_code": "TRADE",
+  "industry_code": "G47",
+  "channel_url": "https://www.openstreetmap.org/node/990003",
+  "platform_type": "ban_do",
+  "description_short": "convenience",
+  "locator_uri": "https://www.openstreetmap.org/node/990003",
+  "observed_at": "2026-12-25T02:40:39.540Z"
+}

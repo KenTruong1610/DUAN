@@ -1,0 +1,19 @@
+{
+  "source_record_id": "osm-node-990001",
+  "entity_type": "HO_KD",
+  "name_observed": "Cà phê Điểm Hẹn (Phường Thảo Điền (TP. Thủ Đức))",
+  "address_observed": "Đường Xuân Thủy, Phường Thảo Điền (TP. Thủ Đức)",
+  "admin_unit_code": "79-760-02",
+  "latitude": 10.806499999999998,
+  "longitude": 106.733,
+  "geo_accuracy": 10,
+  "geocoding_source": "OpenStreetMap (ODbL 1.0)",
+  "geocoding_method": "OVERPASS_API",
+  "domain_code": "FOOD",
+  "industry_code": "I56",
+  "channel_url": "https://example.org/cafe-diem-hen",
+  "platform_type": "website",
+  "description_short": "cafe",
+  "locator_uri": "https://www.openstreetmap.org/node/990001",
+  "observed_at": "2026-12-25T02:40:39.540Z"
+}
